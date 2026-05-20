@@ -1,0 +1,15 @@
+cache/
+.txData/
+node_modules/
+
+*.zip
+*.rar
+*.7z
+*.mp4
+*.log
+
+stream/*.ytd
+stream/*.ydr
+stream/*.yft
+
+*.exe
